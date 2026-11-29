@@ -1,0 +1,14 @@
+// Q125: Open an existing file in append mode
+// and add a new line without overwriting old content.
+#include<stdio.h>
+int main(){
+ FILE *fp;
+ char str[100];
+
+ fp=fopen("info.txt","a");
+ fgets(str,100,stdin);
+
+ fprintf(fp,"%s",str);
+ fclose(fp);
+ return 0;
+}
